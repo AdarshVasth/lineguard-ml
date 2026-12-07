@@ -1,0 +1,11 @@
+{
+  "train_rows": 100,
+  "test_rows": 60,
+  "consensus_inliers": 80,
+  "ransac_test_mae": 0.3115529755371196,
+  "ols_test_mae": 4.385439832460929,
+  "ransac_slope": 0.07997596563485848,
+  "ransac_intercept": 2.0712406080558736,
+  "ols_slope": 0.07673205547537212,
+  "ols_intercept": 7.998464601025574
+}
